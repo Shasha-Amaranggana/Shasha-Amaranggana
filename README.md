@@ -16,6 +16,8 @@
 
 ### 🛠️ Tech Stack
 
+<div align="center">
+
 | Skill | Proficiency |
 |---|---|
 | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) | ⭐⭐⭐⭐ Fairly comfortable |
@@ -24,6 +26,8 @@
 | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | ⭐ Still learning |
 | ![Git & GitHub](https://img.shields.io/badge/-Git%20%26%20GitHub-181717?style=flat&logo=github&logoColor=white) | ⭐⭐⭐ Fairly comfortable |
 | ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white) | ⭐⭐⭐ Fairly comfortable |
+
+</div>
 
 ---
 
@@ -38,7 +42,7 @@
 
 ### 🤝 Get in Touch with Me
 
-Tertarik ingin lebih kenal lagi? Mau temenan?
+Dou you wanna build a Snowman? Tertarik ingin lebih kenal lagi? Mau temenan? Come on, let's go and play.
 
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-sha.ngelag__24-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sha.ngelag_24)
 [![Email](https://img.shields.io/badge/EMAIL-dindashashaam%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dindashashaam@gmail.com)
